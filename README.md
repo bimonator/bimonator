@@ -11,7 +11,7 @@
   "os": ["linux mint", "debian", "windows"],
   "also": ["html", "lua", "powershell", "git"],
   "tinkering": ["raspberry pi", "ollama"],
-  "others": ["claude", "cursor"]
+  "others": ["claude", "llama.cpp"]
 }
 ```
 
@@ -37,7 +37,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,py,js,ts,html,c,lua,tauri,git,nodejs,unity,stackoverflow,raspberrypi,ubuntu,mint,linux,docker,windows,vscode,github,obsidian,discord,npm,powershell&perline=20" />
+    <img src="https://skillicons.dev/icons?i=rust,py,js,ts,html,c,lua,tauri,git,nodejs,raspberrypi,ubuntu,mint,linux,windows,vscode,github,obsidian,npm,powershell&perline=20" />
   </a>
 </p>
 
