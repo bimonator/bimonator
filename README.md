@@ -15,15 +15,6 @@
 }
 ```
 
-<p align="center">
- projects
-</p>
-
-| | |
-|---|---|
-| **[Vapor](https://github.com/bimonator/vapor)** | game launcher for Windows: Steam, Epic, GOG, emulators and your own games in one library (beta) |
-| **[Prismglas](https://github.com/bimonator/prismglas)** | glass taskbar, RGB, fans and drivers in one small Windows app |
-| **[DayZ-Monitor](https://github.com/bimonator/DayZ-Monitor)** | watches a DayZ server from a Raspberry Pi and pings you on Discord |
 
 <p align="center">
   <img src="./pets/clawd-coding.svg" width="200">
